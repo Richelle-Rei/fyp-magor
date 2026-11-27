@@ -20,8 +20,7 @@ This project aims to address this limitation by developing a dynamic caption fra
 ---
 
 ## Video Updates
-Playlist:
-
+Playlist: https://www.youtube.com/playlist?list=PLQN09Ao-zGus 
 
 
 ---
